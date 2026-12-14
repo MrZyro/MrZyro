@@ -31,6 +31,19 @@ result without manual setup.
 
 ## ⭐ Featured Projects
 
+### 🩺 [AoiRepoDoctor](https://github.com/MrZyro/AoiRepoDoctor)
+
+A fast, dependency-free **Rust CLI** that finds why a GitHub repo will fail
+to deploy — before you deploy it.
+
+- Detects Rust, Go, Node.js, and Python runtimes
+- Catches multiple-lockfile conflicts, missing start commands, and
+  undocumented environment variables
+- Flags possible committed secrets without ever printing their values
+- Gives every repo a deploy-readiness score out of 100, locally or in CI
+
+`Rust` · `CLI` · `DevOps` · `CI` · `GitHub Actions`
+
 ### 🦀 [AoiRustTgMusicBot](https://github.com/MrZyro/AoiRustTgMusicBot)
 
 A **100% Rust** Telegram voice-chat music and video streaming bot with group
