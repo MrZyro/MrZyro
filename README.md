@@ -110,6 +110,6 @@ Telegram bots · Rust projects · hosting and deployment tooling · media APIs
 
 **Building in public, one deploy at a time.**
 
-[Telegram](https://t.me/MrZyro) · [Instagram](https://www.instagram.com/zyro_knightcoder) · [YouTube](https://www.youtube.com/@TeamZyroX)
+[Telegram](https://t.me/MrZyro) · [Instagram](https://www.instagram.com/both_minato) · [YouTube](https://www.youtube.com/@mvfemily)
 
 </div>
